@@ -4519,6 +4519,27 @@
       "reason": "ニュースフィードで2回出現"
     },
     {
+      "keyword": "自宅にノートPCを置くだけで報酬がもらえる副業",
+      "category": "副業",
+      "frequency": 2,
+      "score": 20,
+      "reason": "ニュースフィードで2回出現"
+    },
+    {
+      "keyword": "副業プロフェッショナル人材活用支援",
+      "category": "副業",
+      "frequency": 2,
+      "score": 20,
+      "reason": "ニュースフィードで2回出現"
+    },
+    {
+      "keyword": "新規事業やAI",
+      "category": "AIツール",
+      "frequency": 2,
+      "score": 20,
+      "reason": "ニュースフィードで2回出現"
+    },
+    {
       "keyword": "無料でローカルAI環境を簡単に導入できる",
       "category": "AIツール",
       "frequency": 1,
@@ -23091,6 +23112,41 @@
     },
     {
       "keyword": "大規模言語モデルにコードを書かせて生成する画像は専用の画像生成AIが作る画像より有用だとの指摘",
+      "category": "AIツール",
+      "frequency": 1,
+      "score": 10,
+      "reason": "ニュースフィードで1回出現"
+    },
+    {
+      "keyword": "ローカルで動く高性能AI",
+      "category": "AIツール",
+      "frequency": 1,
+      "score": 10,
+      "reason": "ニュースフィードで1回出現"
+    },
+    {
+      "keyword": "PC移植版を開発中の人物がClaudeの脆弱性を悪用した疑いで逮捕される",
+      "category": "AIツール",
+      "frequency": 1,
+      "score": 10,
+      "reason": "ニュースフィードで1回出現"
+    },
+    {
+      "keyword": "レム睡眠時間の増加",
+      "category": "生活改善",
+      "frequency": 1,
+      "score": 10,
+      "reason": "ニュースフィードで1回出現"
+    },
+    {
+      "keyword": "AI搭載おもちゃが子どもにナイフや性について教える事件を受けAmazonが安全規則を強化",
+      "category": "AIツール",
+      "frequency": 1,
+      "score": 10,
+      "reason": "ニュースフィードで1回出現"
+    },
+    {
+      "keyword": "日本語で人間っぽく会話できるAI",
       "category": "AIツール",
       "frequency": 1,
       "score": 10,
