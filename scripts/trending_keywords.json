@@ -4554,6 +4554,27 @@
       "reason": "ニュースフィードで2回出現"
     },
     {
+      "keyword": "許可なく副業",
+      "category": "副業",
+      "frequency": 2,
+      "score": 20,
+      "reason": "ニュースフィードで2回出現"
+    },
+    {
+      "keyword": "交際相手と誤認させて副業を持ち掛ける",
+      "category": "副業",
+      "frequency": 2,
+      "score": 20,
+      "reason": "ニュースフィードで2回出現"
+    },
+    {
+      "keyword": "副業でできる人材紹介",
+      "category": "副業",
+      "frequency": 2,
+      "score": 20,
+      "reason": "ニュースフィードで2回出現"
+    },
+    {
       "keyword": "無料でローカルAI環境を簡単に導入できる",
       "category": "AIツール",
       "frequency": 1,
@@ -23455,6 +23476,20 @@
     },
     {
       "keyword": "生成AIの業務効率化に2",
+      "category": "AIツール",
+      "frequency": 1,
+      "score": 10,
+      "reason": "ニュースフィードで1回出現"
+    },
+    {
+      "keyword": "Apple初となる折りたたみスマホ",
+      "category": "ガジェット",
+      "frequency": 1,
+      "score": 10,
+      "reason": "ニュースフィードで1回出現"
+    },
+    {
+      "keyword": "CIAがアメリカの主要AI企業に一部の極秘情報を共有しているとの報道",
       "category": "AIツール",
       "frequency": 1,
       "score": 10,
