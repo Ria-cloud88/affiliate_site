@@ -4575,6 +4575,13 @@
       "reason": "ニュースフィードで2回出現"
     },
     {
+      "keyword": "AI生成UIだとバレる",
+      "category": "AIツール",
+      "frequency": 2,
+      "score": 20,
+      "reason": "ニュースフィードで2回出現"
+    },
+    {
       "keyword": "無料でローカルAI環境を簡単に導入できる",
       "category": "AIツール",
       "frequency": 1,
@@ -23490,6 +23497,34 @@
     },
     {
       "keyword": "CIAがアメリカの主要AI企業に一部の極秘情報を共有しているとの報道",
+      "category": "AIツール",
+      "frequency": 1,
+      "score": 10,
+      "reason": "ニュースフィードで1回出現"
+    },
+    {
+      "keyword": "主要なTerraformプロバイダーを含む12のリポジトリに機密情報を盗み出すワークフローをプッシュ",
+      "category": "自動化ツール",
+      "frequency": 1,
+      "score": 10,
+      "reason": "ニュースフィードで1回出現"
+    },
+    {
+      "keyword": "2026年のAIまとめ",
+      "category": "AIツール",
+      "frequency": 1,
+      "score": 10,
+      "reason": "ニュースフィードで1回出現"
+    },
+    {
+      "keyword": "2026年はAIエージェントが使用するトークン数が人間を上回る",
+      "category": "AIツール",
+      "frequency": 1,
+      "score": 10,
+      "reason": "ニュースフィードで1回出現"
+    },
+    {
+      "keyword": "写真や動画から3D空間を生成できるフィジカルAI向け基盤モデル",
       "category": "AIツール",
       "frequency": 1,
       "score": 10,
