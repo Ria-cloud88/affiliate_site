@@ -4687,6 +4687,13 @@
       "reason": "ニュースフィードで2回出現"
     },
     {
+      "keyword": "家電転売の副業で男性巡査長が減給1カ月の処分",
+      "category": "副業",
+      "frequency": 2,
+      "score": 20,
+      "reason": "ニュースフィードで2回出現"
+    },
+    {
       "keyword": "無料でローカルAI環境を簡単に導入できる",
       "category": "AIツール",
       "frequency": 1,
@@ -23987,6 +23994,34 @@
     },
     {
       "keyword": "見て反応する全二重AIモデル",
+      "category": "AIツール",
+      "frequency": 1,
+      "score": 10,
+      "reason": "ニュースフィードで1回出現"
+    },
+    {
+      "keyword": "Googleがサイバー防御特化型AI",
+      "category": "AIツール",
+      "frequency": 1,
+      "score": 10,
+      "reason": "ニュースフィードで1回出現"
+    },
+    {
+      "keyword": "Googleが1600億円超の支払いで連邦取引委員会と和解",
+      "category": "ガジェット",
+      "frequency": 1,
+      "score": 10,
+      "reason": "ニュースフィードで1回出現"
+    },
+    {
+      "keyword": "学校や保護者がAI機能をアプトアウト可能に",
+      "category": "AIツール",
+      "frequency": 1,
+      "score": 10,
+      "reason": "ニュースフィードで1回出現"
+    },
+    {
+      "keyword": "AIエージェント開発の遅れ",
       "category": "AIツール",
       "frequency": 1,
       "score": 10,
