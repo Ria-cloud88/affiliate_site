@@ -4771,6 +4771,13 @@
       "reason": "ニュースフィードで2回出現"
     },
     {
+      "keyword": "AIが勝手に",
+      "category": "AIツール",
+      "frequency": 2,
+      "score": 20,
+      "reason": "ニュースフィードで2回出現"
+    },
+    {
       "keyword": "無料でローカルAI環境を簡単に導入できる",
       "category": "AIツール",
       "frequency": 1,
@@ -24393,6 +24400,27 @@
     },
     {
       "keyword": "うたうAIモデル公開",
+      "category": "AIツール",
+      "frequency": 1,
+      "score": 10,
+      "reason": "ニュースフィードで1回出現"
+    },
+    {
+      "keyword": "保険大手アクサのCEOが中国製AIモデルの利用は",
+      "category": "AIツール",
+      "frequency": 1,
+      "score": 10,
+      "reason": "ニュースフィードで1回出現"
+    },
+    {
+      "keyword": "AIで人材需要が増えるとの見方も",
+      "category": "AIツール",
+      "frequency": 1,
+      "score": 10,
+      "reason": "ニュースフィードで1回出現"
+    },
+    {
+      "keyword": "AnthropicがRustっぽいプログラミング言語",
       "category": "AIツール",
       "frequency": 1,
       "score": 10,
