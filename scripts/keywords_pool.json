@@ -1299,6 +1299,14 @@
       "status": "excluded"
     },
     {
+      "keyword": "ボランティアや副業",
+      "category": "副業",
+      "source": "fallback",
+      "score": 40,
+      "discovered_at": "2026-12-21T14:20:08.497501",
+      "status": "excluded"
+    },
+    {
       "keyword": "フリーランス 始め方 案件獲得 収入増加",
       "category": "副業",
       "source": "fallback",

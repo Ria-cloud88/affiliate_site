@@ -11,6 +11,13 @@
       "reason": "ニュースフィードで4回出現"
     },
     {
+      "keyword": "ボランティアや副業",
+      "category": "副業",
+      "frequency": 4,
+      "score": 40,
+      "reason": "ニュースフィードで4回出現"
+    },
+    {
       "keyword": "副業紹介",
       "category": "副業",
       "frequency": 3,
@@ -24330,6 +24337,62 @@
     },
     {
       "keyword": "次期Claude",
+      "category": "AIツール",
+      "frequency": 1,
+      "score": 10,
+      "reason": "ニュースフィードで1回出現"
+    },
+    {
+      "keyword": "無料でオープンソースのAIコーディングエージェント",
+      "category": "AIツール",
+      "frequency": 1,
+      "score": 10,
+      "reason": "ニュースフィードで1回出現"
+    },
+    {
+      "keyword": "Anthropic内部で",
+      "category": "AIツール",
+      "frequency": 1,
+      "score": 10,
+      "reason": "ニュースフィードで1回出現"
+    },
+    {
+      "keyword": "意識を持つAIがいずれ道徳的権利を認められる可能性があるかどうか",
+      "category": "AIツール",
+      "frequency": 1,
+      "score": 10,
+      "reason": "ニュースフィードで1回出現"
+    },
+    {
+      "keyword": "航空局によるAIツール導入が航空管制官を混乱させ航空機の安全性を脅かしていると内部告発者が証言",
+      "category": "AIツール",
+      "frequency": 1,
+      "score": 10,
+      "reason": "ニュースフィードで1回出現"
+    },
+    {
+      "keyword": "AI活用ハッキングが半年で91倍に急増",
+      "category": "AIツール",
+      "frequency": 1,
+      "score": 10,
+      "reason": "ニュースフィードで1回出現"
+    },
+    {
+      "keyword": "AIのベンチマークテストは機能不全で性能を正しく測定できないという指摘",
+      "category": "AIツール",
+      "frequency": 1,
+      "score": 10,
+      "reason": "ニュースフィードで1回出現"
+    },
+    {
+      "keyword": "日本企業へのサイバー攻撃にも悪用される中国製AIハッキングツール",
+      "category": "AIツール",
+      "frequency": 1,
+      "score": 10,
+      "reason": "ニュースフィードで1回出現"
+    },
+    {
+      "keyword": "うたうAIモデル公開",
       "category": "AIツール",
       "frequency": 1,
       "score": 10,
