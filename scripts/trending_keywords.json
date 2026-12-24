@@ -4862,6 +4862,13 @@
       "reason": "ニュースフィードで2回出現"
     },
     {
+      "keyword": "中国AI企業へデータ販売",
+      "category": "AIツール",
+      "frequency": 2,
+      "score": 20,
+      "reason": "ニュースフィードで2回出現"
+    },
+    {
       "keyword": "無料でローカルAI環境を簡単に導入できる",
       "category": "AIツール",
       "frequency": 1,
@@ -24743,6 +24750,34 @@
     },
     {
       "keyword": "住友ゴムはなぜ米AI新興を買ったのか",
+      "category": "AIツール",
+      "frequency": 1,
+      "score": 10,
+      "reason": "ニュースフィードで1回出現"
+    },
+    {
+      "keyword": "席を外しても作業を続けられるAIコーディングエージェント",
+      "category": "AIツール",
+      "frequency": 1,
+      "score": 10,
+      "reason": "ニュースフィードで1回出現"
+    },
+    {
+      "keyword": "Anthropicは法律や監査によるAI規制を推進しており",
+      "category": "AIツール",
+      "frequency": 1,
+      "score": 10,
+      "reason": "ニュースフィードで1回出現"
+    },
+    {
+      "keyword": "ノートPCサイズのオープンモデルは11カ月遅れで最先端AIに追いつく",
+      "category": "AIツール",
+      "frequency": 1,
+      "score": 10,
+      "reason": "ニュースフィードで1回出現"
+    },
+    {
+      "keyword": "レベルのAIをノートPCで実行可能か",
       "category": "AIツール",
       "frequency": 1,
       "score": 10,
