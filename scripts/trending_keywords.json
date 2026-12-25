@@ -4869,6 +4869,20 @@
       "reason": "ニュースフィードで2回出現"
     },
     {
+      "keyword": "AIとたった5分間会話するだけで参加者の約3割が誤った思い込みを捨てるとの研究結果",
+      "category": "AIツール",
+      "frequency": 2,
+      "score": 20,
+      "reason": "ニュースフィードで2回出現"
+    },
+    {
+      "keyword": "消費者庁が悪質な副業勧誘に注意喚起",
+      "category": "副業",
+      "frequency": 2,
+      "score": 20,
+      "reason": "ニュースフィードで2回出現"
+    },
+    {
       "keyword": "無料でローカルAI環境を簡単に導入できる",
       "category": "AIツール",
       "frequency": 1,
@@ -24799,6 +24813,41 @@
     },
     {
       "keyword": "むしろ生成AIで成果物の品質が向上",
+      "category": "AIツール",
+      "frequency": 1,
+      "score": 10,
+      "reason": "ニュースフィードで1回出現"
+    },
+    {
+      "keyword": "AIがでっち上げた参考文献が1年間で12万8000件以上も学術論文に入り込んだとの推計",
+      "category": "AIツール",
+      "frequency": 1,
+      "score": 10,
+      "reason": "ニュースフィードで1回出現"
+    },
+    {
+      "keyword": "OpenAIが未公開だった7つの社内限定AIモデルを追加して総合能力指標",
+      "category": "AIツール",
+      "frequency": 1,
+      "score": 10,
+      "reason": "ニュースフィードで1回出現"
+    },
+    {
+      "keyword": "日本語特化のAIモデル",
+      "category": "AIツール",
+      "frequency": 1,
+      "score": 10,
+      "reason": "ニュースフィードで1回出現"
+    },
+    {
+      "keyword": "gpt",
+      "category": "AIツール",
+      "frequency": 1,
+      "score": 10,
+      "reason": "ニュースフィードで1回出現"
+    },
+    {
+      "keyword": "オープンソースAIを議会に認めさせ勢力を拡大しようと支持者らが集結中",
       "category": "AIツール",
       "frequency": 1,
       "score": 10,
