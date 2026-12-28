@@ -4918,6 +4918,13 @@
       "reason": "ニュースフィードで2回出現"
     },
     {
+      "keyword": "ローマ教皇レオ14世がクリスマスにAIリスクを警告",
+      "category": "AIツール",
+      "frequency": 2,
+      "score": 20,
+      "reason": "ニュースフィードで2回出現"
+    },
+    {
       "keyword": "無料でローカルAI環境を簡単に導入できる",
       "category": "AIツール",
       "frequency": 1,
@@ -24988,6 +24995,27 @@
     },
     {
       "keyword": "AIが変えるエンジニア",
+      "category": "AIツール",
+      "frequency": 1,
+      "score": 10,
+      "reason": "ニュースフィードで1回出現"
+    },
+    {
+      "keyword": "TailRemote",
+      "category": "AIツール",
+      "frequency": 1,
+      "score": 10,
+      "reason": "ニュースフィードで1回出現"
+    },
+    {
+      "keyword": "ビデオ通話からAI製マルウェアを侵入させパスワードなどを抜き出しさらにそのビデオ通話の動画を使って次の犠牲者を誘き出す",
+      "category": "AIツール",
+      "frequency": 1,
+      "score": 10,
+      "reason": "ニュースフィードで1回出現"
+    },
+    {
+      "keyword": "AIエージェントに使わせる前提のOS",
       "category": "AIツール",
       "frequency": 1,
       "score": 10,
