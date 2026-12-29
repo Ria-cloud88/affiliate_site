@@ -4925,6 +4925,20 @@
       "reason": "ニュースフィードで2回出現"
     },
     {
+      "keyword": "無料で複数のAIエージェントをローカルPCでチームとして動かせる",
+      "category": "AIツール",
+      "frequency": 2,
+      "score": 20,
+      "reason": "ニュースフィードで2回出現"
+    },
+    {
+      "keyword": "さまざまなAIモデルと接続できセルフホストにも対応",
+      "category": "AIツール",
+      "frequency": 2,
+      "score": 20,
+      "reason": "ニュースフィードで2回出現"
+    },
+    {
       "keyword": "無料でローカルAI環境を簡単に導入できる",
       "category": "AIツール",
       "frequency": 1,
@@ -25108,6 +25122,27 @@
     {
       "keyword": "中小のAIエージェント活用",
       "category": "AIツール",
+      "frequency": 1,
+      "score": 10,
+      "reason": "ニュースフィードで1回出現"
+    },
+    {
+      "keyword": "弁護士を付けずChatGPTを頼りにAirbnbと係争中の男性が秘密保持命令に違反",
+      "category": "AIツール",
+      "frequency": 1,
+      "score": 10,
+      "reason": "ニュースフィードで1回出現"
+    },
+    {
+      "keyword": "数学教授がAnthropicと共同でLeanを用いて量子トポロジーを形式化し証明を大規模に検証",
+      "category": "AIツール",
+      "frequency": 1,
+      "score": 10,
+      "reason": "ニュースフィードで1回出現"
+    },
+    {
+      "keyword": "プログラマブルキーボード",
+      "category": "ガジェット",
       "frequency": 1,
       "score": 10,
       "reason": "ニュースフィードで1回出現"
